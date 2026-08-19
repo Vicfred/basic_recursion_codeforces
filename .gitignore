@@ -1,0 +1,8 @@
+# Ignore everything.
+*
+
+# Keep C++ solutions and repository metadata.
+!*.cpp
+!LICENSE
+!README.md
+!.gitignore
